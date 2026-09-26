@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>L2B1 Soluções em Tecnologia | Gestão de TI, Infraestrutura e Desenvolvimento</title>
+  <meta name="description" content="L2B1 Soluções em Tecnologia - Consultoria em GLPI, Gestão de TI, Infraestrutura de Redes, Datacenter, Desenvolvimento Web, Desktop e Mobile em Fortaleza-CE.">
+  <meta name="keywords" content="gestão de TI, GLPI, helpdesk, infraestrutura de redes, datacenter, firewall, desenvolvimento web, Fortaleza, Ceará">
+  <meta name="author" content="L2B1 Soluções em Tecnologia">
+  <meta name="robots" content="index, follow">
+  <meta property="og:title" content="L2B1 Soluções em Tecnologia">
+  <meta property="og:description" content="Consultoria em TI, Infraestrutura, Desenvolvimento de Software e Suporte Especializado.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://l2b1.com.br">
+  <link rel="canonical" href="https://l2b1.com.br">
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="favicon-192x192.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="favicon-512x512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta property="og:image" content="imagens/L2B1_Logo_Principal.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ============ PARTICLE CANVAS ============ -->
+  <canvas id="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header id="navbar" class="navbar">
+    <div class="container navbar__inner">
+      <a href="#hero" class="navbar__logo" aria-label="L2B1 Home">
+        <img src="imagens/L2B1_Icone.png" alt="" class="logo-img logo-img--icon" width="44" height="38">
+        <span class="logo-text">L2B1</span>
+      </a>
+      <nav class="navbar__nav" id="nav-menu" aria-label="Navegação principal">
+        <ul class="navbar__list">
+          <li><a href="#hero" class="navbar__link active">Início</a></li>
+          <li><a href="#servicos" class="navbar__link">Serviços</a></li>
+          <li><a href="#sobre" class="navbar__link">Sobre</a></li>
+          <li><a href="#tecnologias" class="navbar__link">Tecnologias</a></li>
+          <li><a href="#contato" class="navbar__link">Contato</a></li>
+        </ul>
+      </nav>
+      <a href="#contato" class="btn btn--primary btn--sm navbar__cta">Fale Conosco</a>
+      <button class="navbar__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="hero" class="hero">
+    <div class="hero__bg-grid" aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--1" aria-hidden="true"></div>
+    <div class="hero__glow hero__glow--2" aria-hidden="true"></div>
+    <div class="container hero__content">
+      <div class="hero__badge" data-aos="fade-down">
+        <span class="pulse-dot"></span>
+        Soluções em Tecnologia
+      </div>
+      <h1 class="hero__title" data-aos="fade-up">
+        Transformamos <span class="gradient-text">tecnologia</span> em resultados para o seu negócio
+      </h1>
+      <p class="hero__subtitle" data-aos="fade-up" data-delay="100">
+        Gestão de TI, Infraestrutura, Desenvolvimento de Software e Consultoria especializada para empresas que buscam eficiência, segurança e inovação.
+      </p>
+      <div class="hero__actions" data-aos="fade-up" data-delay="200">
+        <a href="#servicos" class="btn btn--primary btn--lg">
+          <span>Nossos Serviços</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contato" class="btn btn--glass btn--lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <span>Contato Rápido</span>
+        </a>
+      </div>
+      <div class="hero__stats" data-aos="fade-up" data-delay="300">
+        <div class="stat">
+          <span class="stat__number" style="font-size: 2rem;">✓</span>
+          <span class="stat__label">Projetos Entregues</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__number" data-count="10">0</span><span class="stat__plus">+</span>
+          <span class="stat__label">Anos de Experiência</span>
+        </div>
+        <div class="stat__divider"></div>
+        <div class="stat">
+          <span class="stat__number" style="font-size: 2rem;">★</span>
+          <span class="stat__label">Suporte Premium</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero__scroll" aria-hidden="true">
+      <div class="mouse">
+        <div class="mouse__wheel"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="servicos" class="services section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__tag">O que fazemos</span>
+        <h2 class="section__title">Soluções <span class="gradient-text">completas</span> em TI</h2>
+        <p class="section__desc">Oferecemos um portfólio abrangente de serviços para atender todas as necessidades tecnológicas da sua empresa.</p>
+      </div>
+      <div class="services__grid">
+        <!-- Card 1 -->
+        <article class="service-card" data-aos="fade-up" data-delay="0">
+          <div class="service-card__icon service-card__icon--blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <rect x="2" y="3" width="20" height="14" rx="2"/>
+              <path d="M8 21h8M12 17v4"/>
+              <path d="M7 8l3 3-3 3M12 14h4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Gestão de TI</h3>
+          <p class="service-card__desc">Gerenciamento completo do seu ambiente de TI com monitoramento proativo, suporte técnico e administração de infraestrutura.</p>
+          <ul class="service-card__tags">
+            <li>Monitoramento 24/7</li>
+            <li>Helpdesk</li>
+            <li>NOC</li>
+          </ul>
+        </article>
+        <!-- Card 2 -->
+        <article class="service-card" data-aos="fade-up" data-delay="100">
+          <div class="service-card__icon service-card__icon--purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+              <path d="M2 17l10 5 10-5"/>
+              <path d="M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Consultoria GLPI</h3>
+          <p class="service-card__desc">Implantação, customização e suporte do GLPI para gestão de chamados, inventário de ativos, contratos e base de conhecimento.</p>
+          <ul class="service-card__tags">
+            <li>Implantação</li>
+            <li>Controle de Ativos</li>
+            <li>SLA</li>
+          </ul>
+        </article>
+        <!-- Card 3 -->
+        <article class="service-card" data-aos="fade-up" data-delay="200">
+          <div class="service-card__icon service-card__icon--cyan">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/>
+              <line x1="4" y1="22" x2="4" y2="15"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Helpdesk & Suporte</h3>
+          <p class="service-card__desc">Atendimento técnico especializado com SLA definido, gestão de chamados e resolução rápida de problemas.</p>
+          <ul class="service-card__tags">
+            <li>Suporte N1/N2/N3</li>
+            <li>SLA</li>
+            <li>Remoto/Presencial</li>
+          </ul>
+        </article>
+        <!-- Card 4 -->
+        <article class="service-card" data-aos="fade-up" data-delay="0">
+          <div class="service-card__icon service-card__icon--green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <rect x="1" y="4" width="22" height="16" rx="2"/>
+              <path d="M1 10h22"/>
+              <circle cx="18" cy="15" r="1.5"/>
+              <circle cx="14" cy="15" r="1.5"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Infraestrutura de Redes</h3>
+          <p class="service-card__desc">Projeto, implantação e manutenção de redes corporativas — switches, roteadores, cabeamento estruturado, WiFi e segurança.</p>
+          <ul class="service-card__tags">
+            <li>Redes LAN/WAN</li>
+            <li>WiFi Corporativo</li>
+            <li>VPN</li>
+          </ul>
+        </article>
+        <!-- Card 5 -->
+        <article class="service-card" data-aos="fade-up" data-delay="100">
+          <div class="service-card__icon service-card__icon--orange">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <rect x="2" y="2" width="20" height="8" rx="2"/>
+              <rect x="2" y="14" width="20" height="8" rx="2"/>
+              <circle cx="6" cy="6" r="1"/>
+              <circle cx="6" cy="18" r="1"/>
+              <line x1="10" y1="6" x2="18" y2="6"/>
+              <line x1="10" y1="18" x2="18" y2="18"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Datacenter & Servidores</h3>
+          <p class="service-card__desc">Administração de servidores Linux e Windows, virtualização, backup, alta disponibilidade e gestão de datacenter.</p>
+          <ul class="service-card__tags">
+            <li>Linux</li>
+            <li>Windows Server</li>
+            <li>Virtualização</li>
+          </ul>
+        </article>
+        <!-- Card 6 -->
+        <article class="service-card" data-aos="fade-up" data-delay="200">
+          <div class="service-card__icon service-card__icon--red">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+              <path d="M9 12l2 2 4-4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Firewall & Segurança</h3>
+          <p class="service-card__desc">Implementação e gestão de firewalls, políticas de segurança, proteção contra ameaças e conformidade com normas de segurança.</p>
+          <ul class="service-card__tags">
+            <li>Firewall</li>
+            <li>IDS/IPS</li>
+            <li>Segurança</li>
+          </ul>
+        </article>
+        <!-- Card 7 -->
+        <article class="service-card" data-aos="fade-up" data-delay="0">
+          <div class="service-card__icon service-card__icon--teal">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Telecom & Discadores</h3>
+          <p class="service-card__desc">Soluções em telefonia IP, PABX, discadores automáticos, integração com CRM e otimização de canais de comunicação.</p>
+          <ul class="service-card__tags">
+            <li>VoIP</li>
+            <li>PABX</li>
+            <li>Discadores</li>
+          </ul>
+        </article>
+        <!-- Card 8 -->
+        <article class="service-card" data-aos="fade-up" data-delay="100">
+          <div class="service-card__icon service-card__icon--pink">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="32" height="32">
+              <polyline points="16 18 22 12 16 6"/>
+              <polyline points="8 6 2 12 8 18"/>
+              <line x1="14" y1="4" x2="10" y2="20"/>
+            </svg>
+          </div>
+          <h3 class="service-card__title">Desenvolvimento de Software</h3>
+          <p class="service-card__desc">Criação de sistemas Web, Desktop e Mobile sob medida — do levantamento de requisitos à entrega final com suporte contínuo.</p>
+          <ul class="service-card__tags">
+            <li>Web</li>
+            <li>Desktop</li>
+            <li>Mobile</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT / WHY US ============ -->
+  <section id="sobre" class="about section">
+    <div class="container">
+      <div class="about__grid">
+        <div class="about__visual" data-aos="fade-right">
+          <img src="imagens/L2B1_Logo_Principal.png" alt="L2B1 Soluções em Tecnologia" class="brand-lockup brand-lockup--left" width="170" height="64">
+          <div class="about__terminal">
+            <div class="terminal__bar">
+              <span class="terminal__dot terminal__dot--red"></span>
+              <span class="terminal__dot terminal__dot--yellow"></span>
+              <span class="terminal__dot terminal__dot--green"></span>
+              <span class="terminal__title">l2b1@server:~</span>
+            </div>
+            <div class="terminal__body">
+              <div class="terminal__line" data-line="1"><span class="t-prompt">$</span> <span class="t-cmd">uptime</span></div>
+              <div class="terminal__line" data-line="2"><span class="t-output">10+ anos de xp | 99.9% uptime | suporte premium</span></div>
+              <div class="terminal__line" data-line="3"><span class="t-prompt">$</span> <span class="t-cmd">cat /etc/valores.conf</span></div>
+              <div class="terminal__line" data-line="4"><span class="t-output">compromisso=total</span></div>
+              <div class="terminal__line" data-line="5"><span class="t-output">qualidade=premium</span></div>
+              <div class="terminal__line" data-line="6"><span class="t-output">suporte=24/7</span></div>
+              <div class="terminal__line" data-line="7"><span class="t-prompt">$</span> <span class="t-cmd">systemctl status l2b1</span></div>
+              <div class="terminal__line" data-line="8"><span class="t-success">● l2b1.service - Active (running)</span></div>
+              <div class="terminal__line" data-line="9"><span class="t-prompt">$</span> <span class="t-cursor">_</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="about__content" data-aos="fade-left">
+          <span class="section__tag">Quem somos</span>
+          <h2 class="section__title">Por que escolher a <span class="gradient-text">L2B1</span>?</h2>
+          <p class="about__text">Somos uma empresa especializada em soluções tecnológicas, combinando experiência sólida em infraestrutura com inovação em desenvolvimento de software. Nosso compromisso é entregar resultados reais com excelência técnica.</p>
+          <div class="about__features">
+            <div class="feature">
+              <div class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              </div>
+              <div>
+                <h4 class="feature__title">Experiência Comprovada</h4>
+                <p class="feature__desc">Mais de 10 anos atuando com gestão de TI, infraestrutura e desenvolvimento.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <h4 class="feature__title">Atendimento Ágil</h4>
+                <p class="feature__desc">SLA definido, equipe dedicada e tempo de resposta rápido para sua operação não parar.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <h4 class="feature__title">Segurança em Primeiro Lugar</h4>
+                <p class="feature__desc">Protegemos seus dados e sua infraestrutura com as melhores práticas de mercado.</p>
+              </div>
+            </div>
+            <div class="feature">
+              <div class="feature__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <h4 class="feature__title">Soluções Sob Medida</h4>
+                <p class="feature__desc">Desenvolvemos software e projetamos infraestrutura de acordo com a necessidade real do cliente.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECHNOLOGIES ============ -->
+  <section id="tecnologias" class="tech section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__tag">Stack</span>
+        <h2 class="section__title">Tecnologias que <span class="gradient-text">dominamos</span></h2>
+        <p class="section__desc">Trabalhamos com as melhores plataformas e ferramentas do mercado.</p>
+      </div>
+      <div class="tech__marquee" data-aos="fade-up">
+        <div class="marquee__track">
+          <div class="marquee__content">
+            <span class="tech-badge">Linux</span>
+            <span class="tech-badge">Windows Server</span>
+            <span class="tech-badge">Firewall pfSense</span>
+            <span class="tech-badge">GLPI</span>
+            <span class="tech-badge">Zabbix</span>
+            <span class="tech-badge">Grafana</span>
+            <span class="tech-badge">Docker</span>
+            <span class="tech-badge">VMware</span>
+            <span class="tech-badge">Proxmox</span>
+            <span class="tech-badge">Asterisk</span>
+            <span class="tech-badge">FreePBX</span>
+            <span class="tech-badge">MikroTik</span>
+            <span class="tech-badge">Ubiquiti</span>
+            <span class="tech-badge">Cisco</span>
+            <span class="tech-badge">Active Directory</span>
+            <span class="tech-badge">MySQL</span>
+            <span class="tech-badge">PostgreSQL</span>
+            <span class="tech-badge">PHP</span>
+            <span class="tech-badge">Node.js</span>
+            <span class="tech-badge">React</span>
+            <span class="tech-badge">React Native</span>
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Git</span>
+            <span class="tech-badge">Nginx</span>
+            <span class="tech-badge">Apache</span>
+          </div>
+          <div class="marquee__content" aria-hidden="true">
+            <span class="tech-badge">Linux</span>
+            <span class="tech-badge">Windows Server</span>
+            <span class="tech-badge">Firewall pfSense</span>
+            <span class="tech-badge">GLPI</span>
+            <span class="tech-badge">Zabbix</span>
+            <span class="tech-badge">Grafana</span>
+            <span class="tech-badge">Docker</span>
+            <span class="tech-badge">VMware</span>
+            <span class="tech-badge">Proxmox</span>
+            <span class="tech-badge">Asterisk</span>
+            <span class="tech-badge">FreePBX</span>
+            <span class="tech-badge">MikroTik</span>
+            <span class="tech-badge">Ubiquiti</span>
+            <span class="tech-badge">Cisco</span>
+            <span class="tech-badge">Active Directory</span>
+            <span class="tech-badge">MySQL</span>
+            <span class="tech-badge">PostgreSQL</span>
+            <span class="tech-badge">PHP</span>
+            <span class="tech-badge">Node.js</span>
+            <span class="tech-badge">React</span>
+            <span class="tech-badge">React Native</span>
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Git</span>
+            <span class="tech-badge">Nginx</span>
+            <span class="tech-badge">Apache</span>
+          </div>
+        </div>
+      </div>
+      <div class="tech__categories" data-aos="fade-up">
+        <div class="tech-cat">
+          <div class="tech-cat__icon">🖥️</div>
+          <h3>Infraestrutura</h3>
+          <p>Linux, Windows Server, Proxmox, VMware, Docker, Nginx, Apache</p>
+        </div>
+        <div class="tech-cat">
+          <div class="tech-cat__icon">🌐</div>
+          <h3>Redes</h3>
+          <p>MikroTik, Ubiquiti, Cisco, pfSense, VPN, VLAN, WiFi Enterprise</p>
+        </div>
+        <div class="tech-cat">
+          <div class="tech-cat__icon">📞</div>
+          <h3>Telecom</h3>
+          <p>Asterisk, FreePBX, Discadores, VoIP, PABX IP, SIP Trunk</p>
+        </div>
+        <div class="tech-cat">
+          <div class="tech-cat__icon">💻</div>
+          <h3>Desenvolvimento</h3>
+          <p>PHP, Node.js, React, React Native, Python, MySQL, PostgreSQL</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta section">
+    <div class="cta__glow" aria-hidden="true"></div>
+    <div class="container cta__inner">
+      <img src="imagens/L2B1_Logo_Monocromatica.png" alt="L2B1 Soluções em Tecnologia" class="brand-lockup" data-aos="fade-up" width="180" height="71">
+      <h2 class="cta__title" data-aos="fade-up">Pronto para <span class="gradient-text">elevar</span> sua TI?</h2>
+      <p class="cta__desc" data-aos="fade-up" data-delay="100">Entre em contato e descubra como podemos transformar a tecnologia da sua empresa.</p>
+      <div class="cta__actions" data-aos="fade-up" data-delay="200">
+        <a href="https://wa.me/5585986926673?text=Olá! Gostaria de saber mais sobre os serviços da L2B1." class="btn btn--whatsapp btn--lg" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          <span>WhatsApp</span>
+        </a>
+        <a href="mailto:leewan@l2b1.com.br" class="btn btn--glass btn--lg">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          <span>E-mail</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contato" class="contact section">
+    <div class="container">
+      <div class="section__header" data-aos="fade-up">
+        <span class="section__tag">Contato</span>
+        <h2 class="section__title">Fale <span class="gradient-text">conosco</span></h2>
+        <p class="section__desc">Estamos prontos para ajudar. Entre em contato por qualquer um dos canais abaixo.</p>
+      </div>
+      <div class="contact__grid">
+        <div class="contact__info" data-aos="fade-right">
+          <div class="contact-card">
+            <div class="contact-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <h4>Telefone / WhatsApp</h4>
+              <a href="https://wa.me/5585986926673" target="_blank" rel="noopener">(85) 98692-6673</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <h4>E-mail</h4>
+              <a href="mailto:leewan@l2b1.com.br">leewan@l2b1.com.br</a>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="contact-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="28" height="28"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+            </div>
+            <div>
+              <h4>Website</h4>
+              <a href="https://l2b1.com.br">l2b1.com.br</a>
+            </div>
+          </div>
+        </div>
+        <form class="contact__form" data-aos="fade-left" id="contact-form">
+          <div class="form-group">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Seu nome completo" required>
+          </div>
+          <div class="form-group">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+          </div>
+          <div class="form-group">
+            <label for="phone">Telefone</label>
+            <input type="tel" id="phone" name="phone" placeholder="(85) 99999-9999">
+          </div>
+          <div class="form-group form-group--full">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="5" placeholder="Conte-nos sobre sua necessidade..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary btn--lg btn--full" id="submit-btn">
+            <span>Enviar Mensagem</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+          </button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="#hero" class="navbar__logo" aria-label="L2B1 Home">
+          <img src="imagens/L2B1_Logo_Empilhada.png" alt="L2B1 Soluções em Tecnologia" class="logo-img logo-img--stacked" width="100" height="64">
+        </a>
+        <p>Soluções em Tecnologia — Transformando desafios em inovação.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Navegação</h4>
+        <ul>
+          <li><a href="#hero">Início</a></li>
+          <li><a href="#servicos">Serviços</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#tecnologias">Tecnologias</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Serviços</h4>
+        <ul>
+          <li><a href="#servicos">Gestão de TI</a></li>
+          <li><a href="#servicos">Consultoria GLPI</a></li>
+          <li><a href="#servicos">Infraestrutura</a></li>
+          <li><a href="#servicos">Desenvolvimento</a></li>
+          <li><a href="#servicos">Telecom</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="tel:+5585986926673">(85) 98692-6673</a></li>
+          <li><a href="mailto:leewan@l2b1.com.br">leewan@l2b1.com.br</a></li>
+          <li><a href="https://l2b1.com.br">l2b1.com.br</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container">
+        <p>&copy; 2024 L2B1 Soluções em Tecnologia. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ WHATSAPP FLOAT ============ -->
+  <a href="https://wa.me/5585986926673?text=Olá! Gostaria de saber mais sobre os serviços da L2B1." class="whatsapp-float" target="_blank" rel="noopener" aria-label="Fale conosco pelo WhatsApp" id="whatsapp-float">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="whatsapp-float__tooltip">Fale conosco!</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
